@@ -1,6 +1,5 @@
 GitLab link -> https://gitlab.com/gitlab-org/ci-sample-projects/parent-child-pipelines
-            -> https://gitlab.com/gitlab-org/cli (having license)
-            -> https://gitlab.com/gitlab-org/gitlab 
+            -> https://gitlab.com/gitlab-org/cli (having license) 
             -> https://gitlab.com/gitlab-org/gitlab-runner
 
 Steps to run:
