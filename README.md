@@ -41,13 +41,13 @@ Recommended screenshot placeholders:
 Store screenshots in docs/screenshots/.
 -->
 
-| Analyzer Input | Results Dashboard |
-| --- | --- |
-| ![Analyzer input placeholder](docs/screenshots/analyzer-input.png) | ![Results dashboard placeholder](docs/screenshots/results-dashboard.png) |
+| Methodology Used |
+| --- |
+| ![Methodolofy Diagram](methodology.png) |
 
-| Fork Activity Chart | API Documentation |
-| --- | --- |
-| ![Fork activity chart placeholder](docs/screenshots/fork-activity-chart.png) | ![API docs placeholder](docs/screenshots/api-docs.png) |
+| UML Diagram |
+| --- |
+| ![UML Diagram](umldiagram.png) |
 
 ---
 
@@ -351,12 +351,12 @@ Roadmaps should be credible. Prefer focused, architectural improvements over vag
 
 ---
 
-## Recommended Screenshot Strategy
+<!--## Recommended Screenshot Strategy
 
-<!--
+
 Use screenshots to prove the project is real and polished.
 Avoid screenshots of only code unless the project is a developer tool.
--->
+
 
 1. Capture the first screen with a realistic GitLab repository URL entered.
 2. Capture a completed analysis showing summary cards, chart, and fork table.
@@ -364,13 +364,14 @@ Avoid screenshots of only code unless the project is a developer tool.
 4. Add one architecture diagram image or Mermaid diagram.
 5. Store images under `docs/screenshots/` and keep filenames descriptive.
 
----
-
-## Recommended Architecture Diagram Format
-
-<!--
-Mermaid is ideal for GitHub README files. For portfolio sites, export diagrams as SVG.
+--- 
 -->
+
+<!--## Recommended Architecture Diagram Format
+
+
+Mermaid is ideal for GitHub README files. For portfolio sites, export diagrams as SVG.
+
 
 Use a simple C4-style container diagram:
 
@@ -388,13 +389,13 @@ Recommended tools:
 - Structurizr or PlantUML for larger system-design documentation.
 
 ---
+-->
+<!--## Recruiter Presentation Tips
 
-## Recruiter Presentation Tips
 
-<!--
 This section can be removed from production README files if you prefer a purely product-focused page.
 It is useful while preparing the project for a portfolio.
--->
+
 
 - Lead with the problem and system design, not the fact that it was an assignment or experiment.
 - Include a working demo link and screenshots above the fold.
@@ -406,7 +407,7 @@ It is useful while preparing the project for a portfolio.
 - Use issue/PR history, commit messages, and a small roadmap to show product ownership.
 
 ---
-
+-->
 ## Contributing
 
 <!--
@@ -431,11 +432,11 @@ Then open a pull request with:
 
 ---
 
-## License
+<!--## License
 
-<!--
+
 Update this section once a LICENSE file is added to the repository.
 Recruiters and companies care about clear licensing.
--->
 
-No license file is currently included. Add a `LICENSE` file before distributing or publishing this project for reuse.
+
+No license file is currently included. Add a `LICENSE` file before distributing or publishing this project for reuse.-->
